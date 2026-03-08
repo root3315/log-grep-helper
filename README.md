@@ -82,3 +82,9 @@ python log_grep_helper.py -p "error" app.log -c
 - Colors only when outputting to terminal
 - Handles UTF-8 files, ignores binary garbage
 - Recursively finds `.log` and `.txt` files in directories
+
+## Running Tests
+
+```bash
+pytest test_log_grep_helper.py -v
+```
